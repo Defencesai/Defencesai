@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05090D"/>
+      <stop offset="55%" stop-color="#0A141D"/>
+      <stop offset="100%" stop-color="#05090D"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#182A38" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="15" fill="none" stroke="#1B3242" stroke-width="1.5"/>
+
+  <!-- Left Accent Bar -->
+  <rect x="44" y="48" width="4" height="204" rx="2" fill="url(#cyanGrad)"/>
+
+  <!-- Pill Badge -->
+  <rect x="72" y="48" width="336" height="28" rx="14" fill="#0E2230" stroke="#00E5FF" stroke-opacity="0.45"/>
+  <circle cx="90" cy="62" r="4" fill="#00E5FF"/>
+  <text x="104" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#00E5FF">NEXUS AGENTIC SECURITY STACK · 18 REPOS</text>
+
+  <!-- Brand Title -->
+  <text x="72" y="136" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#F5F8FA">Defences<tspan fill="#00E5FF">.ai</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="72" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="500" fill="#CBD8DF">Agentic AI Cybersecurity Benchmark &amp; Trust Layer</text>
+  <text x="72" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#7D96A8">Zero-Dependency Open-Core Engines · Runtime Governance · MCP Security · Red-Teaming</text>
+
+  <!-- Footer Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#CBD8DF">
+    <rect x="72" y="228" width="136" height="26" rx="6" fill="#101C25" stroke="#1F3647"/>
+    <text x="90" y="245" fill="#00E5FF">defences.ai</text>
+    <rect x="218" y="228" width="150" height="26" rx="6" fill="#101C25" stroke="#1F3647"/>
+    <text x="234" y="245">Apache-2.0 Core</text>
+    <rect x="378" y="228" width="188" height="26" rx="6" fill="#101C25" stroke="#1F3647"/>
+    <text x="394" y="245">122+ Verified Tests</text>
+  </g>
+
+  <!-- Right Geometric Nexus Shield Emblem -->
+  <g transform="translate(995, 150)">
+    <circle cx="0" cy="0" r="106" fill="none" stroke="#00E5FF" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="0" cy="0" r="84" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+    <polygon points="0,-78 66,-44 66,18 0,78 -66,18 -66,-44" fill="#0B1822" stroke="url(#cyanGrad)" stroke-width="3"/>
+    <polygon points="0,-54 46,-30 46,12 0,54 -46,12 -46,-30" fill="#05090D" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M -22,-8 L -5,12 L 26,-22" fill="none" stroke="#00E5FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="-78" r="4" fill="#00E5FF"/>
+    <circle cx="66" cy="-44" r="3.5" fill="#38BDF8"/>
+    <circle cx="-66" cy="-44" r="3.5" fill="#38BDF8"/>
+    <circle cx="0" cy="78" r="4" fill="#00E5FF"/>
+  </g>
+</svg>
