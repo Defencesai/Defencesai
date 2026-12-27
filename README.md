@@ -6,10 +6,10 @@ We build guardrails for AI agents, honest tests for those guardrails, and free t
 | --- | --- |
 | [agent-guardrails](https://github.com/Defencesai/agent-guardrails) | Spending and action rules that sit outside the AI model |
 | [agent-guardrail-bench](https://github.com/Defencesai/agent-guardrail-bench) | 36 scenarios to test any guardrail, ours included |
+| [precision-tolerance-tools](https://github.com/Defencesai/precision-tolerance-tools) | Will the parts fit, and can you prove it? |
 
 | Publishing here next | What it is |
 | --- | --- |
-| **precision-tolerance-tools** | Will the parts fit, and can you prove it? |
 | **research** | The questions we are working on |
 
 ### How our guard decides
