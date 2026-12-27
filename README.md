@@ -2,9 +2,12 @@
 
 We build guardrails for AI agents, honest tests for those guardrails, and free tools that help people spot scams. We show our working, including what we don't know yet.
 
+| Start here | What it is |
+| --- | --- |
+| [agent-guardrails](https://github.com/Defencesai/agent-guardrails) | Spending and action rules that sit outside the AI model |
+
 | Publishing here next | What it is |
 | --- | --- |
-| **agent-guardrails** | Spending and action rules that sit outside the AI model |
 | **agent-guardrail-bench** | 36 scenarios to test any guardrail, ours included |
 | **precision-tolerance-tools** | Will the parts fit, and can you prove it? |
 | **research** | The questions we are working on |
