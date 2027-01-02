@@ -29,7 +29,7 @@
   <!-- Pill Badge -->
   <rect x="72" y="48" width="336" height="28" rx="14" fill="#0E2230" stroke="#00E5FF" stroke-opacity="0.45"/>
   <circle cx="90" cy="62" r="4" fill="#00E5FF"/>
-  <text x="104" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#00E5FF">NEXUS AGENTIC SECURITY STACK · 18 REPOS</text>
+  <text x="104" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#00E5FF">NEXUS AGENTIC SECURITY STACK · 23 REPOS</text>
 
   <!-- Brand Title -->
   <text x="72" y="136" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#F5F8FA">Defences<tspan fill="#00E5FF">.ai</tspan></text>
@@ -43,7 +43,7 @@
     <rect x="72" y="228" width="136" height="26" rx="6" fill="#101C25" stroke="#1F3647"/>
     <text x="90" y="245" fill="#00E5FF">defences.ai</text>
     <rect x="218" y="228" width="150" height="26" rx="6" fill="#101C25" stroke="#1F3647"/>
-    <text x="234" y="245">Apache-2.0 Core</text>
+    <text x="234" y="245">Open-Core Tools</text>
     <rect x="378" y="228" width="188" height="26" rx="6" fill="#101C25" stroke="#1F3647"/>
     <text x="394" y="245">122+ Verified Tests</text>
   </g>

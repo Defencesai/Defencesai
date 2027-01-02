@@ -8,14 +8,26 @@
   <a href="https://defences.ai"><img src="https://img.shields.io/badge/Website-defences.ai-00E5FF?style=for-the-badge&labelColor=05090D" alt="Defences.ai" /></a>
   <a href="https://defences.ai/enterprise/lab"><img src="https://img.shields.io/badge/Agent_Security_Lab-Live-00E5FF?style=for-the-badge&labelColor=05090D" alt="Agent Security Lab" /></a>
   <a href="mailto:info@defences.ai"><img src="https://img.shields.io/badge/Enterprise-info@defences.ai-38BDF8?style=for-the-badge&labelColor=05090D" alt="Contact" /></a>
-  <img src="https://img.shields.io/badge/Open_Core-18_Public_Repos-00E5FF?style=for-the-badge&labelColor=05090D" alt="18 Repos" />
+  <img src="https://img.shields.io/badge/Open_Core-23_Public_Repos-00E5FF?style=for-the-badge&labelColor=05090D" alt="23 Repos" />
 </p>
 
 ---
 
 ### Mission
 
-**Defences.ai** is building the **Agentic AI Cybersecurity Benchmark & Trust Layer** for autonomous intelligence. We ship zero-dependency, Apache-2.0 open-core security engines, deterministic policy firewalls, cryptographic agent identity protocols, and honest adversarial benchmarks—so enterprises can deploy autonomous AI with hard mathematical boundaries outside the model.
+**Defences.ai** is building the **Agentic AI Cybersecurity Benchmark & Trust Layer** for autonomous intelligence. We ship zero-dependency, open-core security engines, deterministic policy firewalls, cryptographic agent identity protocols, and honest adversarial benchmarks—so enterprises can deploy autonomous AI with hard mathematical boundaries outside the model.
+
+---
+
+### New Releases
+
+| Repository | What It Does | Runtime | License |
+| --- | --- | --- | --- |
+| [**kya-pqc**](https://github.com/Defencesai/kya-pqc) | Post-quantum agent identity, multi-hop delegation verification, and tamper-evident audit ledger | Python · Zero Deps | MIT |
+| [**pqc-cbom-radar**](https://github.com/Defencesai/pqc-cbom-radar) | Offline cryptographic inventory scanner with CycloneDX 1.6 export for post-quantum migration planning | Python · Zero Deps | MIT |
+| [**defences-atlas**](https://github.com/Defencesai/defences-atlas) | Asset and evidence coverage atlas for AI apps, MCP servers, APIs, containers, and CI/CD pipelines | Python · Zero Deps | MIT |
+| [**agent-gods-eye**](https://github.com/Defencesai/agent-gods-eye) | Visual threat radar and blast-radius mapper for AI agent swarms and MCP tool calls | Python · Zero Deps | MIT |
+| [**nine-lamps**](https://github.com/Defencesai/nine-lamps) | Nine offline browser tools for using AI safely, with no account and no tracking | JavaScript · Zero Deps | Apache-2.0 |
 
 ---
 
@@ -33,7 +45,7 @@ flowchart TB
 
 ---
 
-### Complete 17-Repository Open-Core Security & Research Stack
+### 17-Repository Core Security & Research Stack
 
 #### 1. Runtime Governance & Policy Control
 | Repository | What It Does | Runtime |
@@ -72,7 +84,7 @@ flowchart TB
 
 ### Enterprise, Nexus Runtime Pro & Red-Team Certification
 
-Every repository above ships its **single-node core under Apache-2.0**. For production multi-agent fleets and regulated enterprises, **Defences.ai** provides:
+Our core repositories are licensed under **Apache-2.0** or **MIT**. Check each repository for its license. For production multi-agent fleets and regulated enterprises, **Defences.ai** provides:
 
 - **Nexus Runtime Pro:** Multi-agent fleet policy control, distributed kill-switches, SSO/RBAC, KMS/HSM vaults, and real-time SIEM/SOAR telemetry.
 - **Compliance Export Packs:** Automated evidence bundles for **SOC2, ISO 42001, NIST AI RMF, HIPAA, India DPDP Act, and the EU AI Act**.
